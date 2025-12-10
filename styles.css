@@ -1,0 +1,105 @@
+/* Content Script Styles - Only for modals on websites */
+#qa-blc-modal, #qa-blc-loader-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+}
+
+.qa-blc-container {
+  background: #ffffff;
+  padding: 20px;
+  width: 600px;
+  max-height: 80vh;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+  overflow-y: auto;
+}
+
+.qa-blc-container h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.qa-blc-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.qa-blc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+.qa-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.qa-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.qa-btn-primary {
+  background: #007bff;
+  color: white;
+}
+
+.qa-btn-danger {
+  background: #d9534f;
+  color: white;
+}
+
+.qa-btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.qa-copy-btn {
+  background: #0d6efd;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Loader */
+.qa-loader {
+  font-size: 24px;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.qa-loader .dot {
+  display: inline-block;
+  animation: blink 1.5s infinite;
+  opacity: 0.2;
+  margin: 0 2px;
+}
+
+.qa-loader .dot:nth-child(1) { animation-delay: 0s; }
+.qa-loader .dot:nth-child(2) { animation-delay: 0.3s; }
+.qa-loader .dot:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes blink {
+  0%, 80%, 100% { opacity: 0.2; }
+  40% { opacity: 1; }
+}
+
+body.qa-blc-loading {
+  overflow: hidden;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lekhocha de Link-e</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">Lekhocha de Link-e</h1>
+    
+    <div class="description">
+      <p>This extension scans all links on a page or within a specific section and sends HTTP requests to check if any links are broken or inaccessible.</p>
+    </div>
+
+    <div class="actions">
+      <button id="scanFullPageBtn" class="btn btn-primary">
+        <span class="btn-icon">🔍</span>
+        Scan Full Page
+      </button>
+      
+      <div class="section-scan">
+        <div class="input-group">
+          <label for="selectorInput">CSS Selector or Element ID:</label>
+          <input 
+            type="text" 
+            id="selectorInput" 
+            placeholder="e.g., #content, .main-section, div#sidebar"
+            class="selector-input"
+          />
+        </div>
+        <button id="scanSectionBtn" class="btn btn-secondary">
+          <span class="btn-icon">📍</span>
+          Scan Section
+        </button>
+      </div>
+    </div>
+
+    <div id="statusMessage" class="status-message"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
